@@ -37,9 +37,11 @@ A Node.js-based web application that tracks and displays the live location of co
 ### Steps:
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/realtime-location-tracker.git
-cd realtime-location-tracker
+Clone the project:
+
+```bash
+git clone https://github.com/alisha0906/realtime-device-track.git
+cd realtime-device-track
 
 # 2. Install dependencies
 npm install
